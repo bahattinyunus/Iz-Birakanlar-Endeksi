@@ -96,3 +96,7 @@ Bu listeye giren isimler şu üç kriterden birinde insanlığın ufkunu açmı�
 ## 🌌 Kapanış Notu
 
 Bu repo bir son değil. İnsanlık var oldukça aklın yürüyüşü devam edecek; fizik, biyoloji, yazılım veya uzay bilimlerinde Sünnetullah'ı keşfeden yeni isimler çıkacaktır. Mesele, bu gücü ve bilgiyi dünyayı ifsat etmek (yok etmek) için mi, yoksa yeryüzünü imar etmek (kemale erdirmek) için mi kullanacağımızdır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
