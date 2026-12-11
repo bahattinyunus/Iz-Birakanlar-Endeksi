@@ -97,6 +97,26 @@ Bu listeye giren isimler şu üç kriterden birinde insanlığın ufkunu açmı�
 
 Bu repo bir son değil. İnsanlık var oldukça aklın yürüyüşü devam edecek; fizik, biyoloji, yazılım veya uzay bilimlerinde Sünnetullah'ı keşfeden yeni isimler çıkacaktır. Mesele, bu gücü ve bilgiyi dünyayı ifsat etmek (yok etmek) için mi, yoksa yeryüzünü imar etmek (kemale erdirmek) için mi kullanacağımızdır.
 
+<!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-EDUCATION%20%26%20RESEARCH-059669?style=for-the-badge" alt="Education & Research" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
+
+<!-- ARAT-DYNAMICS-BRAND -->
+<p align="center">
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
