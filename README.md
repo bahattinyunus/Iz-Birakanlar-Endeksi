@@ -97,10 +97,12 @@ Bu listeye giren isimler şu üç kriterden birinde insanlığın ufkunu açmı�
 
 Bu repo bir son değil. İnsanlık var oldukça aklın yürüyüşü devam edecek; fizik, biyoloji, yazılım veya uzay bilimlerinde Sünnetullah'ı keşfeden yeni isimler çıkacaktır. Mesele, bu gücü ve bilgiyi dünyayı ifsat etmek (yok etmek) için mi, yoksa yeryüzünü imar etmek (kemale erdirmek) için mi kullanacağımızdır.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
